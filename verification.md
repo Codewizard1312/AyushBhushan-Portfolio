@@ -5,7 +5,7 @@
 - 20 unique selected public project repositories; 2 rows of ten with duplicated visual nodes for looping.
 - Live verification is HTTP status + application title, not full functional testing of underlying apps.
 - Local Chromium was unavailable, so new per-project screenshots could not be captured. The deployed portfolio was inspected in a cloud desktop browser at 1348×926; 20 unique cards, search, Power BI category filter, RiskLens case study, pause/play, opposite CSS directions, no horizontal page overflow, and GitHub metadata refresh were verified. Mobile/tablet visual QA, touch tests, and Lighthouse remain unverified.
-- Target GitHub repository became available as an empty public repository. Repository has been initialized and source commit is being assembled.
+- Target GitHub repository became available as an empty public repository. Source committed and main branch verified. Commit a0e5982e91d043b1c43e8df0813c44b9d8cf3d20. The main-branch project catalogue contains 20 records.
 - No personal photograph or avatar.
 
 ## Project link checks
@@ -45,3 +45,5 @@
 - Vercel Hobby team production READY: https://ayushbhushan-portfolio.vercel.app
 - Home, project JSON (20 records), styles, script, PDF and GitHub API all returned HTTP 200.
 - Desktop cloud browser showed 13 reachable demos, normal/reverse gallery directions and live GitHub count of 31 public repositories.
+
+- GitHub repository: https://github.com/Codewizard1312/AyushBhushan-Portfolio
