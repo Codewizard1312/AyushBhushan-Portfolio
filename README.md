@@ -5,6 +5,11 @@
 
 A responsive professional portfolio built around a curated snapshot of 20 public GitHub project repositories, with seamless two-row motion, accessible browsing, project case studies, technical skills, career timeline and downloadable resume. No photograph or avatar.
 
+## Desktop preview
+![Actual deployed homepage](docs/screenshots/AyushBhushan-Portfolio-Desktop.jpg)
+
+![Actual project showcase](docs/screenshots/AyushBhushan-Portfolio-Projects.jpg)
+
 ## Local setup
 ```sh
 python -m http.server 8080 --directory public

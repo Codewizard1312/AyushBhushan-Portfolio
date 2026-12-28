@@ -1,0 +1,492 @@
+[
+  {
+    "id": "CivicConnect",
+    "title": "CivicConnect",
+    "category": "NLP",
+    "description": "Civic service discovery, complaint classification and document assistance.",
+    "stack": [
+      "Next.js",
+      "FastAPI",
+      "scikit-learn",
+      "Supabase"
+    ],
+    "imagePath": "docs/screenshots/civicconnect-dashboard.jpg",
+    "candidate": "https://civicconnect-amber-mu.vercel.app/",
+    "imageType": "Screenshot",
+    "repo": "https://github.com/Codewizard1312/CivicConnect",
+    "branch": "main",
+    "features": [
+      "Seven supported cities: Delhi (default), Mumbai, Kolkata, Chennai, Noida, Gurugram, Bengaluru.",
+      "Authentic Google Maps city embed, city selector, map search and Google external navigation. Key-enabled JavaScript Maps integration for custom pins, grid clustering, click location, satellite toggle; requires a restricted Google k",
+      "Create and inspect civic reports, filter, export CSV; local demo storage when signed out and Supabase owner-restricted records after signing in.",
+      "Real trained TF-IDF logistic regression classifier, category and department suggestions requiring human confirmation.",
+      "PM-USP CSSS advisory fresh-application screening against a Ministry FAQ; broader portal discovery and bookmark list."
+    ],
+    "doc": "README reviewed",
+    "limit": "See repository limitations and evaluation disclosures."
+  },
+  {
+    "id": "TravelMate",
+    "title": "TravelMate",
+    "category": "Predictive Analytics",
+    "description": "Preference-based travel itineraries, budget optimization and route planning.",
+    "stack": [
+      "JavaScript",
+      "Python",
+      "Ridge",
+      "Google Maps"
+    ],
+    "imagePath": "assets/linkedin/concept.jpg",
+    "candidate": "https://travelmate-nine-tau.vercel.app",
+    "imageType": "Concept cover",
+    "repo": "https://github.com/Codewizard1312/TravelMate",
+    "branch": "main",
+    "features": [
+      "56 curated destinations (47 in India, nine international), 325 attractions, nine countries, searchable by city, country, region or attraction; content-vector preference matching.",
+      "Itinerary generation, manageable day plans, explicit visit windows, travel/rest allowances, daily and per-person budget allocations, full-trip detail view, add/remove/reorder activities, calendar export and print.",
+      "Google-hosted interactive place preview with official keyless Maps search and directions URLs, travel-mode selection, and mobile-safe multi-stop links. Coordinate-based exact stop ordering for up to nine stops uses direct distance",
+      "Category budget allocations constrained to the selected budget, plan comparison, expense entry and CSV export.",
+      "Receipt text parser and category classifier; editable confirmation."
+    ],
+    "doc": "README reviewed",
+    "limit": "See repository limitations and evaluation disclosures."
+  },
+  {
+    "id": "ReturnGuard",
+    "title": "ReturnGuard",
+    "category": "Machine Learning",
+    "description": "Governed refund-risk triage with reviewer checkpoints and auditable decisions.",
+    "stack": [
+      "Python",
+      "Logistic regression",
+      "JavaScript"
+    ],
+    "imagePath": "assets/branding/linkedin-thumbnail.png",
+    "candidate": "https://returnguard-portfolio.rubyaspen2048.chatgpt.site",
+    "imageType": "Project cover",
+    "repo": "https://github.com/Codewizard1312/ReturnGuard",
+    "branch": "main",
+    "features": [
+      "Customer storefront, shopping cart and simulated checkout",
+      "Order history, return wizard, refund tracking, rating and appeal",
+      "Evidence file fingerprinting (SHA-256 and 64-bit difference hash), near-duplicate matching, minimum image dimensions and file type/size checks",
+      "Ten-stage governed server-side evaluation with trace metadata",
+      "Reviewer queue, risk score, log-odds feature contributions, case decisions with mandatory justification"
+    ],
+    "doc": "README reviewed",
+    "limit": "See repository limitations and evaluation disclosures."
+  },
+  {
+    "id": "CommercePilot",
+    "title": "CommercePilot",
+    "category": "NLP",
+    "description": "Catalogue-grounded shopping assistant with typed search and guarded checkout.",
+    "stack": [
+      "Next.js",
+      "FastAPI",
+      "TF-IDF",
+      "TypeScript"
+    ],
+    "imagePath": "docs/storefront-desktop.png",
+    "candidate": "https://commercepilot-three.vercel.app/",
+    "imageType": "Screenshot",
+    "repo": "https://github.com/Codewizard1312/CommercePilot",
+    "branch": "main",
+    "features": [
+      "Original indigo/teal interface inspired by compact product-grid and assistant/cart patterns.",
+      "300 synthetic SKU records in nine categories, illustrated with original generated product photography.",
+      "Keyword filters, budget constraints, TF-IDF lexical vector retrieval, comparison, follow-up product references and constrained cart confirmation.",
+      "Browser-local wishlist, cart, coupon DEMO10, quantity management, simulated checkout, order cancellation and text invoices.",
+      "Demo admin overview, inventory edits, sales chart, local tool traces and guardrail events."
+    ],
+    "doc": "README reviewed",
+    "limit": "See repository limitations and evaluation disclosures."
+  },
+  {
+    "id": "AutoPulse",
+    "title": "AutoPulse",
+    "category": "Computer Vision",
+    "description": "Vehicle maintenance intelligence with experimental visual and audio assessments.",
+    "stack": [
+      "Next.js",
+      "Python",
+      "FastAPI",
+      "OCR"
+    ],
+    "imagePath": "docs/autopulse-linkedin.png",
+    "candidate": "https://autopulse-vehicle-health.vercel.app",
+    "imageType": "Project cover",
+    "repo": "https://github.com/Codewizard1312/AutoPulse",
+    "branch": "main",
+    "features": [
+      "Multi-vehicle garage, editing and deletion, petrol/diesel/CNG/hybrid/EV categories, manual service intervals.",
+      "Overview with transparent 0–100 assessment, known-data coverage, component observations, fuel and expenditure charts, outstanding reminders.",
+      "Rule-based maintenance schedule and manual odometer/time intervals plus a trained experimental synthetic maintenance risk model, not a prediction of exact breakdowns.",
+      "Full-tank fuel calculations accounting for partial fills, fuel cost records, service records, expense tracking and CSV export.",
+      "Microphone/audio upload, actual waveform and spectral energy, quality validation, and experimental synthetic-trained audio classification with a signal-feature screen; uploads stay local."
+    ],
+    "doc": "README reviewed",
+    "limit": "See repository limitations and evaluation disclosures."
+  },
+  {
+    "id": "episcope-360-covid19-intelligence",
+    "title": "EpiScope 360",
+    "category": "Tableau",
+    "description": "Historical public-health surveillance analytics with reproducible forecasting.",
+    "stack": [
+      "Tableau",
+      "DuckDB",
+      "Python",
+      "SQL"
+    ],
+    "imagePath": "assets/thumbnails/EpiScope_360_GitHub_Banner.png",
+    "candidate": "",
+    "imageType": "Project cover",
+    "repo": "https://github.com/Codewizard1312/episcope-360-covid19-intelligence",
+    "branch": "main",
+    "features": [
+      "Historical Surveillance Data: Reflects WHO-reported counts through 2026-12-06; NOT real-time monitoring or clinical/diagnostic accuracy.",
+      "Surveillance Completeness Shift: Non-null weekly country case reporting dropped from 93.2% (2021) to 27.9% (2026).",
+      "CFR ≠ IFR: Reported Case-Fatality Ratio divides reported deaths by reported cases and excludes untested/asymptomatic infections.",
+      "No Patient Recovery Counts: WHO global data contains no recovery counts; Dashboard 11 measures trend decline from historical peak.",
+      "Forecasting Scope: Historical modeling experiment only. India's final 26w window contained all-zero/null reports and is disclosed honestly."
+    ],
+    "doc": "README reviewed",
+    "limit": "See source repository for implementation and limitations."
+  },
+  {
+    "id": "aegis-360-defence-intelligence",
+    "title": "AEGIS 360",
+    "category": "Tableau",
+    "description": "Public aggregate economic and geopolitical risk intelligence.",
+    "stack": [
+      "Tableau",
+      "DuckDB",
+      "Python",
+      "SQL"
+    ],
+    "imagePath": "screenshots/01_global_strategic_command.png",
+    "candidate": "https://codewizard1312.github.io/aegis-360-defence-intelligence/",
+    "imageType": "Analytical export",
+    "repo": "https://github.com/Codewizard1312/aegis-360-defence-intelligence",
+    "branch": "main",
+    "features": [
+      "Global Defence Spending (2025): $2,837.6B nominal ($2,085.6B constant 2015 USD, US-CPI/GDP-deflator chained), equivalent to 2.46% of global GDP across 149 reporting economies (official WB/SIPRI WLD aggregate: $2,856.0B, 0.64% gap ",
+      "Top 5 Economies (2025): USA $954.4B (3.12% GDP, 33.6% global share), China $335.5B (1.72% GDP, 11.8%), Russia $190.4B (7.50% GDP, 6.7%), Germany $113.6B (2.27% GDP, 4.0%), India $92.1B (2.30% GDP, 3.2%).",
+      "India Strategic Trajectory: Union Budget Defence BE expanded from ₹2.29 lakh cr (FY 2014–15) to ₹7.85 lakh cr (FY 2026–27 BE, +15.19% YoY); domestic defence production reached ₹1.78 lakh cr (FY 2025–26) and defence exports climbed",
+      "Global Arms Industry: SIPRI Top 100 aggregate arms revenues climbed from $524B (2019) to a record $766B (2025, +7.7% real YoY); Indian DPSUs HAL (#48, $4.01B) and BEL (#62, $2.70B) featured among cited Top 100 primes.",
+      "Arms Trade Concentration (SIPRI TIV, 2015–2025 cumulative): Top 5 exporters led by USA (125,734M TIV), Russia (45,535M), France (29,742M), China (18,185M), Germany (18,101M). Top importers led by Saudi Arabia (28,859M), India (28,"
+    ],
+    "doc": "README reviewed",
+    "limit": "See repository limitations and evaluation disclosures."
+  },
+  {
+    "id": "RiskLens",
+    "title": "RiskLens",
+    "category": "Power BI",
+    "description": "Banking risk, explainable credit analytics and fraud-model evaluation on synthetic data.",
+    "stack": [
+      "Power BI",
+      "Python",
+      "PostgreSQL",
+      "XGBoost"
+    ],
+    "imagePath": "screenshots/04_ml_roc_pr_calibration.png",
+    "candidate": "",
+    "imageType": "Analytical export",
+    "repo": "https://github.com/Codewizard1312/RiskLens",
+    "branch": "main",
+    "features": [],
+    "doc": "README reviewed",
+    "limit": "See source repository for implementation and limitations."
+  },
+  {
+    "id": "InstaPulse-360",
+    "title": "InstaPulse 360",
+    "category": "Power BI",
+    "description": "Social media BI and engagement forecasting on clearly labeled synthetic data.",
+    "stack": [
+      "Power BI",
+      "DAX",
+      "Python",
+      "SQL"
+    ],
+    "imagePath": "assets/thumbnails/dashboard_collage_12pages.png",
+    "candidate": "",
+    "imageType": "Dashboard preview",
+    "repo": "https://github.com/Codewizard1312/InstaPulse-360",
+    "branch": "main",
+    "features": [
+      "Follower Growth Forecasting (90-day backtest, avg across 10 accounts):",
+      "Pre-Post Engagement Prediction (8,000 train / 2,000 chronological test):",
+      "Anomaly Detection & Strategic Recommendations: 187 statistical anomalies flagged + 60 prioritized, quantified actions generated across 6 strategic categories.",
+      "[ENVIRONMENT_AUDIT.md](docs/ENVIRONMENT_AUDIT.md)",
+      "[DATA_QUALITY_REPORT.md](docs/DATA_QUALITY_REPORT.md)"
+    ],
+    "doc": "README reviewed",
+    "limit": "See source repository for implementation and limitations."
+  },
+  {
+    "id": "sonicwave",
+    "title": "SonicWave",
+    "category": "Machine Learning",
+    "description": "Music discovery using hybrid recommendation methods and listening analytics.",
+    "stack": [
+      "Next.js",
+      "scikit-learn",
+      "Supabase",
+      "Recharts"
+    ],
+    "imagePath": "assets/sonicwave-portfolio-thumbnail.png",
+    "candidate": "https://sonicwave-web.vercel.app",
+    "imageType": "Project cover",
+    "repo": "https://github.com/Codewizard1312/sonicwave",
+    "branch": "main",
+    "features": [
+      "Glassmorphic Now-Playing Dashboard: Full-bleed blurred dynamic album-art backdrop, slim vertical icon rail, split hero now-playing card with animated equalizer bars, gradient seek & volume sliders, and persistent cross-route mini-",
+      "148 Verified Legal Playable Tracks: Streamed legally via Audius Public API v1 (HTTP 206 byte-range verified audio/mpeg streams across 107 artists and 148 albums). Zero copyrighted scraping or DRM bypass.",
+      "Hybrid ML Recommendation Engine: Content-based filtering (standardized audio features + TF-IDF cosine similarity), Collaborative Filtering (TruncatedSVD), K-Means clustering (6 clusters), and greedy MMR artist-diversity reranking ",
+      "Real-Time Web Audio API DSP: 7-band BiquadFilterNode Equalizer (7 presets + Custom) and live FFT Canvas Visualizer (bars, waveform, circle, particles). Stops rendering automatically when paused or tab hidden.",
+      "Advanced Semantic & Voice Search: Trigram typo-tolerance, natural-language intent detection (\"calm music for studying\"), genre/mood filters, and Web Speech API voice search."
+    ],
+    "doc": "README reviewed",
+    "limit": "See source repository for implementation and limitations."
+  },
+  {
+    "id": "sentinel-bharat",
+    "title": "Sentinel Bharat",
+    "category": "Geospatial Analytics",
+    "description": "Multi-source disaster monitoring and geospatial risk signals, not an official warning service.",
+    "stack": [
+      "Next.js",
+      "MapLibre",
+      "Python",
+      "PostGIS"
+    ],
+    "imagePath": "assets/sentinel-bharat-banner.png",
+    "candidate": "",
+    "imageType": "Project cover",
+    "repo": "https://github.com/Codewizard1312/sentinel-bharat",
+    "branch": "main",
+    "features": [
+      "Multi-Source Real Data Pipeline: NDMA SACHET CAP 1.2 RSS, USGS Earthquake FDSNWS GeoJSON, GDACS (UN/EC), NASA EONET v3, NASA FIRMS VIIRS South Asia 24h CSV (delayed satellite pass), Open-Meteo Weather & CAMS Air Quality, and sanit",
+      "20-Hazard Extensible Taxonomy & Honest Coverage Matrix: Explicitly documents actual source status, update intervals, satellite pass latency, and known limitations.",
+      "Geospatial Intelligence: Interactive MapLibre GL JS India map powered by keyless OpenFreeMap dark vector tiles (OpenStreetMap attribution) with severity-coded markers, event detail links, and user location overlay.",
+      "Hazard-Specific Risk Engine: Evaluates distance, official/scientific severity, recency decay, and source reliability using per-hazard radii (never a single universal threshold).",
+      "Safe Emergency Alarm Engine: 5 internal severity levels (informational, advisory, watch, warning, critical). Unverified news reports NEVER independently trigger critical alarms. Includes an isolated device-local Test Alarm drill."
+    ],
+    "doc": "README reviewed",
+    "limit": "See repository limitations and evaluation disclosures."
+  },
+  {
+    "id": "GymFlowAI",
+    "title": "GymFlow",
+    "category": "Predictive Analytics",
+    "description": "Gym management with churn modeling and analytics workflows.",
+    "stack": [
+      "Next.js",
+      "FastAPI",
+      "scikit-learn",
+      "PostgreSQL"
+    ],
+    "imagePath": "",
+    "candidate": "https://gymflowai-web.vercel.app",
+    "imageType": "",
+    "repo": "https://github.com/Codewizard1312/GymFlowAI",
+    "branch": "main",
+    "features": [
+      "Live Web App: https://gymflowai-web.vercel.app",
+      "Live API (Demo/Ephemeral SQLite): https://gymflowai-api.vercel.app",
+      "Swagger Docs: https://gymflowai-api.vercel.app/docs",
+      "GitHub: https://github.com/Codewizard1312/GymFlowAI",
+      "Swagger Docs: http://localhost:8000/docs"
+    ],
+    "doc": "README reviewed",
+    "limit": "See source repository for implementation and limitations."
+  },
+  {
+    "id": "careerpilot-ai",
+    "title": "CareerPilot",
+    "category": "NLP",
+    "description": "Hybrid job search, resume extraction and career recommendation workflows.",
+    "stack": [
+      "Next.js",
+      "FastAPI",
+      "LangGraph",
+      "pgvector"
+    ],
+    "imagePath": "",
+    "candidate": "https://careerpilot-ai-web-sepia.vercel.app",
+    "imageType": "",
+    "repo": "https://github.com/Codewizard1312/careerpilot-ai",
+    "branch": "main",
+    "features": [
+      "Conversational AI Career Agent (/agent): 9-node LangGraph StateGraph with 12 schema-validated, user-authorised tools, multi-turn constraint persistence in PostgreSQL (Delhi → Only remote ones → ₹25,000 → Save the second job), prom",
+      "Hybrid Semantic Job Search (/jobs): Combines PostgreSQL tsvector GIN full-text search with pgvector HNSW cosine similarity via Reciprocal Rank Fusion (k = 60), gated by deterministic SQL hard filters (location, work mode, employme",
+      "Resume Intelligence (/resume): PDF (pdfplumber) and DOCX (python-docx) upload with binary signature checks, untrusted-data isolation, Pydantic structured extraction, human review/edit before profile sync, evidence-based suggestion",
+      "Personalised Recommendations (/recommendations): Transparent 6-factor ranking (35% semantic, 30% skill match, 15% role fit, 10% experience, 5% location/mode, 5% freshness) with strict eligibility filtering, feedback loops (interes",
+      "Skill Gap & Kanban Tracker (/skills, /saved, /tracker): Side-by-side skill gap roadmaps plus a 7-stage drag-and-drop Kanban application tracker with immutable status history and Recharts funnel analytics."
+    ],
+    "doc": "README reviewed",
+    "limit": "See repository limitations and evaluation disclosures."
+  },
+  {
+    "id": "SwasthyaSetu",
+    "title": "SwasthyaSetu",
+    "category": "Machine Learning",
+    "description": "Educational health screening and report extraction using synthetic model data.",
+    "stack": [
+      "React",
+      "FastAPI",
+      "scikit-learn",
+      "SQLite"
+    ],
+    "imagePath": "docs/swasthyasetu-thumbnail.png",
+    "candidate": "https://swasthyasetu-web-beta.vercel.app",
+    "imageType": "Project cover",
+    "repo": "https://github.com/Codewizard1312/SwasthyaSetu",
+    "branch": "main",
+    "features": [
+      "Live Web App: <https://swasthyasetu-web-beta.vercel.app>",
+      "Live API & Docs: <https://swasthyasetu-api-lemon.vercel.app/docs>",
+      "Frontend: <http://localhost:5173>",
+      "API documentation: <http://localhost:8000/docs>",
+      "API health: <http://localhost:8000/api/health>"
+    ],
+    "doc": "README reviewed",
+    "limit": "See source repository for implementation and limitations."
+  },
+  {
+    "id": "RideWise",
+    "title": "RideWise",
+    "category": "Data Analytics",
+    "description": "Ride comparison platform for India with web and mobile architecture.",
+    "stack": [
+      "Next.js",
+      "FastAPI",
+      "React Native",
+      "PostgreSQL"
+    ],
+    "imagePath": "",
+    "candidate": "",
+    "imageType": "",
+    "repo": "https://github.com/Codewizard1312/RideWise",
+    "branch": "main",
+    "features": [
+      "Web & PWA: Next.js, React, TypeScript, Tailwind CSS, Framer Motion, Lucide Icons, Zustand, TanStack Query",
+      "Android Mobile: React Native, Expo, Expo Router, TypeScript, NativeWind",
+      "Backend: Python, FastAPI, Pydantic, SQLAlchemy, REST API (/api/v1)",
+      "Database & Auth: Supabase PostgreSQL, Supabase Auth, Row Level Security",
+      "Maps: Google Maps Platform (Places Autocomplete, Routes API, Geocoding)"
+    ],
+    "doc": "README reviewed",
+    "limit": "See source repository for implementation and limitations."
+  },
+  {
+    "id": "AttendVision-AI",
+    "title": "AttendVision",
+    "category": "Computer Vision",
+    "description": "Consent-gated attendance verification and institutional analytics.",
+    "stack": [
+      "Next.js",
+      "FastAPI",
+      "ONNX",
+      "Flutter"
+    ],
+    "imagePath": "",
+    "candidate": "https://attend-vision-ai-five.vercel.app",
+    "imageType": "",
+    "repo": "https://github.com/Codewizard1312/AttendVision-AI",
+    "branch": "main",
+    "features": [
+      "Strict Multi-Tenant Isolation & RBAC: institution_id scoping on all tenant entities, server-side role checks, and PostgreSQL RLS enabled across all 46 public tables.",
+      "Consent-Gated 1:1 Biometrics: No mass surveillance or 1:N classroom scanning. Raw facial frames are discarded immediately after processing; templates are Fernet-encrypted at rest. Approved non-biometric attendance alternatives are",
+      "Commercially Permissible Model Stack:",
+      "Multi-Layer Verification: trusted in-app/webcam live capture (no gallery upload), single-use nonce challenges, Idempotency-Key, unique (student_id, attendance_session_id) DB constraint, Haversine/polygon GPS geofencing + mock-loca",
+      "CI/CD (.github/workflows/ci.yml): All 4 jobs passing on main (Node 24-compatible actions v7/v6):"
+    ],
+    "doc": "README reviewed",
+    "limit": "See repository limitations and evaluation disclosures."
+  },
+  {
+    "id": "DocuMind",
+    "title": "DocuMind",
+    "category": "NLP",
+    "description": "Source-grounded contract review, document extraction and version comparison.",
+    "stack": [
+      "FastAPI",
+      "React",
+      "Azure AI",
+      "PostgreSQL"
+    ],
+    "imagePath": "",
+    "candidate": "",
+    "imageType": "",
+    "repo": "https://github.com/Codewizard1312/DocuMind",
+    "branch": "main",
+    "features": [
+      "Neon Managed Auth email/password sign-up and sign-in, persistent browser sessions, session expiry handling, profile, and logout.",
+      "JWT verification by FastAPI using the configured Neon JWKS URL, EdDSA signatures, and issuer, audience, and expiry checks.",
+      "PostgreSQL persistence with SQLAlchemy 2.x and Alembic migrations; application traffic uses the pooled DATABASE_URL, migrations prefer DATABASE_URL_UNPOOLED.",
+      "Owner-scoped project, contract, version, analysis, conversation, message, obligation, deadline, chunk, and audit records.",
+      "PDF and DOCX extraction with Azure AI Document Intelligence, 2-page/4 MB PDF request splitting, layout/table retention, and original page numbering; UTF-8 TXT is decoded locally."
+    ],
+    "doc": "README reviewed",
+    "limit": "See source repository for implementation and limitations."
+  },
+  {
+    "id": "MonsoonIQ-MANAV-RACHNA",
+    "title": "MonsoonIQ",
+    "category": "Geospatial Analytics",
+    "description": "India-focused weather monitoring and transparent forecast uncertainty assessment.",
+    "stack": [
+      "TypeScript",
+      "Leaflet",
+      "Open-Meteo"
+    ],
+    "imagePath": "",
+    "candidate": "",
+    "imageType": "",
+    "repo": "https://github.com/Codewizard1312/MonsoonIQ-MANAV-RACHNA",
+    "branch": "main",
+    "features": [
+      "Real weather data from Open-Meteo",
+      "India-first regional monitoring",
+      "Forecast timeline with lead-time risk scoring",
+      "Selected-location briefing view",
+      "Map-based location selection"
+    ],
+    "doc": "README reviewed",
+    "limit": "See source repository for implementation and limitations."
+  },
+  {
+    "id": "TechFusion-VAPT-Report",
+    "title": "TechFusion VAPT Report",
+    "category": "Security Analytics",
+    "description": "Repository-hosted vulnerability assessment and penetration testing report.",
+    "stack": [],
+    "imagePath": "",
+    "candidate": "",
+    "imageType": "",
+    "repo": "https://github.com/Codewizard1312/TechFusion-VAPT-Report",
+    "branch": "main",
+    "features": [],
+    "doc": "README unavailable",
+    "limit": "See source repository for implementation and limitations."
+  },
+  {
+    "id": "crime_management_system",
+    "title": "Crime Management System",
+    "category": "Data Analytics",
+    "description": "Repository-hosted crime management system; documentation was unavailable.",
+    "stack": [],
+    "imagePath": "",
+    "candidate": "",
+    "imageType": "",
+    "repo": "https://github.com/Codewizard1312/crime_management_system",
+    "branch": "main",
+    "features": [],
+    "doc": "README unavailable",
+    "limit": "See source repository for implementation and limitations."
+  }
+]
