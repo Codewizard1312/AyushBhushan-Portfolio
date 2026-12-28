@@ -42,5 +42,5 @@ for filename,width,height in [('Ayush-Bhushan-LinkedIn.png',1200,627),('Ayush-Bh
  d.text((65,190),'Transforming Data',font=f(55),fill='#f0f3f9')
  d.text((65,254),'into Intelligence.',font=f(55),fill='#7fe9df')
  d.text((65,360),'AI/ML Engineer  |  Data Analyst',font=f(29),fill='#b6c4de')
- d.text((65,height-95),'20 PROJECTS  /  MACHINE LEARNING  /  ANALYTICS',font=f(19),fill='#a3b1c6')
+ d.text((65,height-95),'16 PROJECTS  /  MACHINE LEARNING  /  ANALYTICS',font=f(19),fill='#a3b1c6')
  im.save(p/filename)

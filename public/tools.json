@@ -1,0 +1,170 @@
+[
+  {
+    "name": "Python",
+    "image": "assets/logos/python.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
+    "slug": "python"
+  },
+  {
+    "name": "R",
+    "image": "assets/logos/r.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg",
+    "slug": "r"
+  },
+  {
+    "name": "PostgreSQL",
+    "image": "assets/logos/postgresql.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg",
+    "slug": "postgresql"
+  },
+  {
+    "name": "Excel",
+    "image": "assets/logos/excel.svg",
+    "source": "https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_excel.svg",
+    "slug": "excel"
+  },
+  {
+    "name": "Power BI",
+    "image": "assets/logos/powerbi.svg",
+    "source": "https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg",
+    "slug": "powerbi"
+  },
+  {
+    "name": "Pandas",
+    "image": "assets/logos/pandas.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg",
+    "slug": "pandas"
+  },
+  {
+    "name": "NumPy",
+    "image": "assets/logos/numpy.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg",
+    "slug": "numpy"
+  },
+  {
+    "name": "Matplotlib",
+    "image": "assets/logos/matplotlib.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg",
+    "slug": "matplotlib"
+  },
+  {
+    "name": "Plotly",
+    "image": "assets/logos/plotly.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/plotly/plotly-original.svg",
+    "slug": "plotly"
+  },
+  {
+    "name": "Scikit-learn",
+    "image": "assets/logos/scikitlearn.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg",
+    "slug": "scikitlearn"
+  },
+  {
+    "name": "TensorFlow",
+    "image": "assets/logos/tensorflow.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg",
+    "slug": "tensorflow"
+  },
+  {
+    "name": "PyTorch",
+    "image": "assets/logos/pytorch.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg",
+    "slug": "pytorch"
+  },
+  {
+    "name": "OpenCV",
+    "image": "assets/logos/opencv.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg",
+    "slug": "opencv"
+  },
+  {
+    "name": "Jupyter",
+    "image": "assets/logos/jupyter.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg",
+    "slug": "jupyter"
+  },
+  {
+    "name": "Hugging Face",
+    "image": "assets/logos/huggingface.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/huggingface/huggingface-original.svg",
+    "slug": "huggingface"
+  },
+  {
+    "name": "FastAPI",
+    "image": "assets/logos/fastapi.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg",
+    "slug": "fastapi"
+  },
+  {
+    "name": "Next.js",
+    "image": "assets/logos/nextjs.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg",
+    "slug": "nextjs"
+  },
+  {
+    "name": "React",
+    "image": "assets/logos/react.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg",
+    "slug": "react"
+  },
+  {
+    "name": "TypeScript",
+    "image": "assets/logos/typescript.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg",
+    "slug": "typescript"
+  },
+  {
+    "name": "Supabase",
+    "image": "assets/logos/supabase.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg",
+    "slug": "supabase"
+  },
+  {
+    "name": "Docker",
+    "image": "assets/logos/docker.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg",
+    "slug": "docker"
+  },
+  {
+    "name": "Git",
+    "image": "assets/logos/git.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg",
+    "slug": "git"
+  },
+  {
+    "name": "Vercel",
+    "image": "assets/logos/vercel.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg",
+    "slug": "vercel"
+  },
+  {
+    "name": "Azure",
+    "image": "assets/logos/azure.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg",
+    "slug": "azure"
+  },
+  {
+    "name": "GitHub",
+    "image": "assets/logos/github.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg",
+    "slug": "github"
+  },
+  {
+    "name": "LinkedIn",
+    "image": "assets/logos/linkedin.svg",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg",
+    "slug": "linkedin"
+  },
+  {
+    "name": "Tableau",
+    "slug": "tableau",
+    "source": "https://raw.githubusercontent.com/Codewizard1312/Codewizard1312/main/assets/tableau.svg",
+    "image": "assets/logos/tableau.svg"
+  },
+  {
+    "name": "DuckDB",
+    "slug": "duckdb",
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/duckdb/duckdb-original.svg",
+    "image": "assets/logos/duckdb.svg"
+  }
+]

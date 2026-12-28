@@ -120,7 +120,7 @@
     "branch": "main",
     "features": [
       "Multi-vehicle garage, editing and deletion, petrol/diesel/CNG/hybrid/EV categories, manual service intervals.",
-      "Overview with transparent 0–100 assessment, known-data coverage, component observations, fuel and expenditure charts, outstanding reminders.",
+      "Overview with transparent 0\u2013100 assessment, known-data coverage, component observations, fuel and expenditure charts, outstanding reminders.",
       "Rule-based maintenance schedule and manual odometer/time intervals plus a trained experimental synthetic maintenance risk model, not a prediction of exact breakdowns.",
       "Full-tank fuel calculations accounting for partial fills, fuel cost records, service records, expense tracking and CSV export.",
       "Microphone/audio upload, actual waveform and spectral energy, quality validation, and experimental synthetic-trained audio classification with a signal-feature screen; uploads stay local."
@@ -147,7 +147,7 @@
     "features": [
       "Historical Surveillance Data: Reflects WHO-reported counts through 2026-12-06; NOT real-time monitoring or clinical/diagnostic accuracy.",
       "Surveillance Completeness Shift: Non-null weekly country case reporting dropped from 93.2% (2021) to 27.9% (2026).",
-      "CFR ≠ IFR: Reported Case-Fatality Ratio divides reported deaths by reported cases and excludes untested/asymptomatic infections.",
+      "CFR \u2260 IFR: Reported Case-Fatality Ratio divides reported deaths by reported cases and excludes untested/asymptomatic infections.",
       "No Patient Recovery Counts: WHO global data contains no recovery counts; Dashboard 11 measures trend decline from historical peak.",
       "Forecasting Scope: Historical modeling experiment only. India's final 26w window contained all-zero/null reports and is disclosed honestly."
     ],
@@ -173,9 +173,9 @@
     "features": [
       "Global Defence Spending (2025): $2,837.6B nominal ($2,085.6B constant 2015 USD, US-CPI/GDP-deflator chained), equivalent to 2.46% of global GDP across 149 reporting economies (official WB/SIPRI WLD aggregate: $2,856.0B, 0.64% gap ",
       "Top 5 Economies (2025): USA $954.4B (3.12% GDP, 33.6% global share), China $335.5B (1.72% GDP, 11.8%), Russia $190.4B (7.50% GDP, 6.7%), Germany $113.6B (2.27% GDP, 4.0%), India $92.1B (2.30% GDP, 3.2%).",
-      "India Strategic Trajectory: Union Budget Defence BE expanded from ₹2.29 lakh cr (FY 2014–15) to ₹7.85 lakh cr (FY 2026–27 BE, +15.19% YoY); domestic defence production reached ₹1.78 lakh cr (FY 2025–26) and defence exports climbed",
+      "India Strategic Trajectory: Union Budget Defence BE expanded from \u20b92.29 lakh cr (FY 2014\u201315) to \u20b97.85 lakh cr (FY 2026\u201327 BE, +15.19% YoY); domestic defence production reached \u20b91.78 lakh cr (FY 2025\u201326) and defence exports climbed",
       "Global Arms Industry: SIPRI Top 100 aggregate arms revenues climbed from $524B (2019) to a record $766B (2025, +7.7% real YoY); Indian DPSUs HAL (#48, $4.01B) and BEL (#62, $2.70B) featured among cited Top 100 primes.",
-      "Arms Trade Concentration (SIPRI TIV, 2015–2025 cumulative): Top 5 exporters led by USA (125,734M TIV), Russia (45,535M), France (29,742M), China (18,185M), Germany (18,101M). Top importers led by Saudi Arabia (28,859M), India (28,"
+      "Arms Trade Concentration (SIPRI TIV, 2015\u20132025 cumulative): Top 5 exporters led by USA (125,734M TIV), Russia (45,535M), France (29,742M), China (18,185M), Germany (18,101M). Top importers led by Saudi Arabia (28,859M), India (28,"
     ],
     "doc": "README reviewed",
     "limit": "See repository limitations and evaluation disclosures."
@@ -321,7 +321,7 @@
     "repo": "https://github.com/Codewizard1312/careerpilot-ai",
     "branch": "main",
     "features": [
-      "Conversational AI Career Agent (/agent): 9-node LangGraph StateGraph with 12 schema-validated, user-authorised tools, multi-turn constraint persistence in PostgreSQL (Delhi → Only remote ones → ₹25,000 → Save the second job), prom",
+      "Conversational AI Career Agent (/agent): 9-node LangGraph StateGraph with 12 schema-validated, user-authorised tools, multi-turn constraint persistence in PostgreSQL (Delhi \u2192 Only remote ones \u2192 \u20b925,000 \u2192 Save the second job), prom",
       "Hybrid Semantic Job Search (/jobs): Combines PostgreSQL tsvector GIN full-text search with pgvector HNSW cosine similarity via Reciprocal Rank Fusion (k = 60), gated by deterministic SQL hard filters (location, work mode, employme",
       "Resume Intelligence (/resume): PDF (pdfplumber) and DOCX (python-docx) upload with binary signature checks, untrusted-data isolation, Pydantic structured extraction, human review/edit before profile sync, evidence-based suggestion",
       "Personalised Recommendations (/recommendations): Transparent 6-factor ranking (35% semantic, 30% skill match, 15% role fit, 10% experience, 5% location/mode, 5% freshness) with strict eligibility filtering, feedback loops (interes",
@@ -407,86 +407,5 @@
     ],
     "doc": "README reviewed",
     "limit": "See repository limitations and evaluation disclosures."
-  },
-  {
-    "id": "DocuMind",
-    "title": "DocuMind",
-    "category": "NLP",
-    "description": "Source-grounded contract review, document extraction and version comparison.",
-    "stack": [
-      "FastAPI",
-      "React",
-      "Azure AI",
-      "PostgreSQL"
-    ],
-    "imagePath": "",
-    "candidate": "",
-    "imageType": "",
-    "repo": "https://github.com/Codewizard1312/DocuMind",
-    "branch": "main",
-    "features": [
-      "Neon Managed Auth email/password sign-up and sign-in, persistent browser sessions, session expiry handling, profile, and logout.",
-      "JWT verification by FastAPI using the configured Neon JWKS URL, EdDSA signatures, and issuer, audience, and expiry checks.",
-      "PostgreSQL persistence with SQLAlchemy 2.x and Alembic migrations; application traffic uses the pooled DATABASE_URL, migrations prefer DATABASE_URL_UNPOOLED.",
-      "Owner-scoped project, contract, version, analysis, conversation, message, obligation, deadline, chunk, and audit records.",
-      "PDF and DOCX extraction with Azure AI Document Intelligence, 2-page/4 MB PDF request splitting, layout/table retention, and original page numbering; UTF-8 TXT is decoded locally."
-    ],
-    "doc": "README reviewed",
-    "limit": "See source repository for implementation and limitations."
-  },
-  {
-    "id": "MonsoonIQ-MANAV-RACHNA",
-    "title": "MonsoonIQ",
-    "category": "Geospatial Analytics",
-    "description": "India-focused weather monitoring and transparent forecast uncertainty assessment.",
-    "stack": [
-      "TypeScript",
-      "Leaflet",
-      "Open-Meteo"
-    ],
-    "imagePath": "",
-    "candidate": "",
-    "imageType": "",
-    "repo": "https://github.com/Codewizard1312/MonsoonIQ-MANAV-RACHNA",
-    "branch": "main",
-    "features": [
-      "Real weather data from Open-Meteo",
-      "India-first regional monitoring",
-      "Forecast timeline with lead-time risk scoring",
-      "Selected-location briefing view",
-      "Map-based location selection"
-    ],
-    "doc": "README reviewed",
-    "limit": "See source repository for implementation and limitations."
-  },
-  {
-    "id": "TechFusion-VAPT-Report",
-    "title": "TechFusion VAPT Report",
-    "category": "Security Analytics",
-    "description": "Repository-hosted vulnerability assessment and penetration testing report.",
-    "stack": [],
-    "imagePath": "",
-    "candidate": "",
-    "imageType": "",
-    "repo": "https://github.com/Codewizard1312/TechFusion-VAPT-Report",
-    "branch": "main",
-    "features": [],
-    "doc": "README unavailable",
-    "limit": "See source repository for implementation and limitations."
-  },
-  {
-    "id": "crime_management_system",
-    "title": "Crime Management System",
-    "category": "Data Analytics",
-    "description": "Repository-hosted crime management system; documentation was unavailable.",
-    "stack": [],
-    "imagePath": "",
-    "candidate": "",
-    "imageType": "",
-    "repo": "https://github.com/Codewizard1312/crime_management_system",
-    "branch": "main",
-    "features": [],
-    "doc": "README unavailable",
-    "limit": "See source repository for implementation and limitations."
   }
 ]
