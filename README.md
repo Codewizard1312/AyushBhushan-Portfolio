@@ -39,3 +39,6 @@ No secrets, private repositories, personal address, phone number, personal photo
 - Career journey separates experience, internships and five selected certifications with accessible click-to-flip cards.
 - The four supplied thumbnails are retained at their original 160-pixel width; other existing images remain unchanged.
 - Logo sources: public/tools.json and public/brand-sources.json. Unbranded methods remain text badges. The five user-selected certifications show issuer logos without dates or links, as requested.
+
+## Portfolio v4
+Direct section headings, two branded expertise flip cards, scroll-animated career roadmap, separate certification section. Gallery and existing projects unchanged.

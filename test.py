@@ -6,7 +6,7 @@ class PortfolioTests(unittest.TestCase):
  def test_exclusions(self): self.assertFalse(set(x['id'] for x in d)&{'MonsoonIQ-MANAV-RACHNA','TechFusion-VAPT-Report','crime_management_system','DocuMind'})
  def test_logo_assets(self):
   logos=json.loads((p/'tools.json').read_text());self.assertGreaterEqual(len(logos),37);self.assertTrue(all((p/x['image']).exists() for x in logos))
- def test_flip_cards(self): self.assertEqual((p/'index.html').read_text().count('class="flip-card"'),16)
+ def test_flip_cards(self): self.assertEqual(len(re.findall(r'class="flip-card(?: [^"]+)?"',(p/'index.html').read_text())),18)
  def test_contacts(self):
   html=(p/'index.html').read_text();self.assertIn('https://www.linkedin.com/in/ayush-bhushan-408174320/',html);self.assertIn('mailto:ayushbhushan132004@gmail.com',html)
  def test_assets(self):
@@ -25,7 +25,17 @@ class PortfolioTests(unittest.TestCase):
   for x in d:self.assertTrue(x['documentedTools'])
  def test_journey(self):
   html=(p/'index.html').read_text()
-  self.assertEqual(html.count('class="journey-column"'),3);self.assertEqual(html.count('class="credential-link"'),0);self.assertIn('Oracle AI Vector Search Certified Professional',html);self.assertIn('IBM SkillsBuild',html)
+  self.assertIn('id="roadmapProgress"',html);self.assertEqual(html.count('class="roadmap-stop"'),8);self.assertIn('Manav Rachna Student',html);self.assertIn('YBI Foundation Intern',html);self.assertIn('id="certifications"',html)
+  cert=html.split('<section id="certifications"')[1].split('</section>')[0]
+  self.assertEqual(cert.count('class="flip-card"'),5);self.assertNotIn('flip-meta',cert);self.assertNotIn('credential-link',cert);self.assertIn('Oracle AI Vector Search Certified Professional',cert);self.assertIn('IBM SkillsBuild',cert)
   brands=json.loads((p/'brand-sources.json').read_text());self.assertTrue(all((p/x['image']).exists() for x in brands.values()))
+ def test_expertise_flip(self):
+  html=(p/'index.html').read_text();section=html.split('id="expertise"')[1].split('class="tool-heading"')[0]
+  self.assertEqual(section.count('class="flip-card expertise-flip"'),2)
+  logos=re.findall(r'src="(assets/logos/[^"]+)"',section);self.assertGreaterEqual(len(logos),30);self.assertTrue(all((p/x).is_file() for x in logos))
+ def test_no_slogans(self):
+  html=(p/'index.html').read_text();js=(p/'script.js').read_text()
+  for quote in ['Transforming','From ideas to impact.','Two disciplines.','Learning by building.','build something meaningful','quoteReveal']:self.assertNotIn(quote,html)
+  self.assertNotIn('quoteReveal',js);self.assertIn('hero-name',html)
 if __name__=='__main__':unittest.main(verbosity=2)
 

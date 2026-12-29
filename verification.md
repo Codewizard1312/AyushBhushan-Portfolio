@@ -15,3 +15,9 @@
 - Technology results are mapped to documented stacks and README references; explicitly unprovisioned technologies excluded. No independent claim that every optional integration is live.
 - Experience/internship/certification columns, 16 rotating cards, five user-selected credentials. No dates or links on certification cards, per user instructions. Verified issuer marks used where available; other entries use organization names.
 - GitHub Actions Portfolio validation passed. Vercel production deployment dpl_F9TpwTcxWBYnLyuUMWvjiJLiUtb2 is READY and the public domain is aliased. Verified in a live desktop browser: Power BI marquee logo finds RiskLens and InstaPulse 360 (2/16), Python badge finds 16/16, Oracle card flips and reveals its detail, five certification cards have no dates or links, no completed images failed to load, and no page-level horizontal overflow was observed. Local Chromium unavailable; dedicated mobile browser testing was not performed.
+
+## Portfolio v4
+- Removed the introductory quote/reveal and slogan-style section headings; name always visible.
+- Two expertise flip cards with authentic local tool logos and discipline-level project filters.
+- Eight career milestones in a responsive, scroll-progress roadmap; research and achievements retained separately. Five user-selected credentials in a dedicated section, without dates or links.
+- 16/16 automated source checks passed, and JavaScript syntax checked. Production browser verification pending.
