@@ -166,5 +166,59 @@
     "slug": "duckdb",
     "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/duckdb/duckdb-original.svg",
     "image": "assets/logos/duckdb.svg"
+  },
+  {
+    "name": "JavaScript",
+    "slug": "javascript",
+    "image": "assets/logos/javascript.svg",
+    "source": "https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg"
+  },
+  {
+    "name": "Flutter",
+    "slug": "flutter",
+    "image": "assets/logos/flutter.svg",
+    "source": "https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg"
+  },
+  {
+    "name": "SQLite",
+    "slug": "sqlite",
+    "image": "assets/logos/sqlite.svg",
+    "source": "https://github.com/devicons/devicon/blob/master/icons/sqlite/sqlite-original.svg"
+  },
+  {
+    "name": "React Native",
+    "slug": "reactnative",
+    "image": "assets/logos/reactnative.svg",
+    "source": "https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg"
+  },
+  {
+    "name": "Google Maps",
+    "slug": "googlemaps",
+    "image": "assets/logos/googlemaps.svg",
+    "source": "https://github.com/gilbarbara/logos/blob/main/logos/google-maps.svg"
+  },
+  {
+    "name": "LangGraph",
+    "slug": "langgraph",
+    "image": "assets/logos/langgraph.svg",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/langgraph.svg"
+  },
+  {
+    "name": "MapLibre",
+    "slug": "maplibre",
+    "image": "assets/logos/maplibre.svg",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/maplibre.svg"
+  },
+  {
+    "name": "ONNX",
+    "slug": "onnx",
+    "image": "assets/logos/onnx.svg",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/onnx.svg"
+  },
+  {
+    "name": "XGBoost",
+    "slug": "xgboost",
+    "image": "assets/logos/xgboost.png",
+    "source": "https://github.com/xgboost-ai/xgboost-ai.github.io/blob/master/images/logo/xgboost-logo-trimmed.png"
   }
 ]

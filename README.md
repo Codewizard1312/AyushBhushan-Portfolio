@@ -32,3 +32,10 @@ Deploy on Vercel Hobby; framework preset Other, output directory public. The sou
 
 ## Security
 No secrets, private repositories, personal address, phone number, personal photograph or unverified contact details are included. Links use public HTTPS destinations. No database, form or paid model calls are required.
+
+
+## Portfolio v3
+- Click an animated technology logo or a project-card technology badge to jump to a filtered project grid; no duplicate technology-button strip.
+- Career journey separates experience, internships and five selected certifications with accessible click-to-flip cards.
+- The four supplied thumbnails are retained at their original 160-pixel width; other existing images remain unchanged.
+- Logo sources: public/tools.json and public/brand-sources.json. Unbranded methods remain text badges. The five user-selected certifications show issuer logos without dates or links, as requested.

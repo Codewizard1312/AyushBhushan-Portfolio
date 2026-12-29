@@ -1,0 +1,44 @@
+{
+  "anthropic": {
+    "name": "anthropic",
+    "slug": "anthropic",
+    "image": "assets/logos/anthropic.svg",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/anthropic.svg"
+  },
+  "datacamp": {
+    "name": "datacamp",
+    "slug": "datacamp",
+    "image": "assets/logos/datacamp.svg",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/datacamp.svg"
+  },
+  "infosys": {
+    "name": "infosys",
+    "slug": "infosys",
+    "image": "assets/logos/infosys.svg",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/infosys.svg"
+  },
+  "isro": {
+    "name": "isro",
+    "slug": "isro",
+    "image": "assets/logos/isro.svg",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/isro.svg"
+  },
+  "aws": {
+    "name": "aws",
+    "slug": "aws",
+    "image": "assets/logos/aws.svg",
+    "source": "https://github.com/gilbarbara/logos/blob/main/logos/aws.svg"
+  },
+  "oracle": {
+    "name": "oracle",
+    "slug": "oracle",
+    "image": "assets/logos/oracle.svg",
+    "source": "https://github.com/gilbarbara/logos/blob/main/logos/oracle.svg"
+  },
+  "ibm": {
+    "name": "ibm",
+    "slug": "ibm",
+    "image": "assets/logos/ibm.svg",
+    "source": "https://github.com/gilbarbara/logos/blob/main/logos/ibm.svg"
+  }
+}

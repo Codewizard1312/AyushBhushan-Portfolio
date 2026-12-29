@@ -5,13 +5,13 @@ class PortfolioTests(unittest.TestCase):
  def test_count(self): self.assertEqual(len(d),16);self.assertEqual(len(set(x["id"] for x in d)),16)
  def test_exclusions(self): self.assertFalse(set(x['id'] for x in d)&{'MonsoonIQ-MANAV-RACHNA','TechFusion-VAPT-Report','crime_management_system','DocuMind'})
  def test_logo_assets(self):
-  logos=json.loads((p/'tools.json').read_text());self.assertEqual(len(logos),28);self.assertTrue(all((p/x['image']).exists() for x in logos))
- def test_flip_cards(self): self.assertEqual((p/'index.html').read_text().count('class="flip-card"'),12)
+  logos=json.loads((p/'tools.json').read_text());self.assertGreaterEqual(len(logos),37);self.assertTrue(all((p/x['image']).exists() for x in logos))
+ def test_flip_cards(self): self.assertEqual((p/'index.html').read_text().count('class="flip-card"'),16)
  def test_contacts(self):
   html=(p/'index.html').read_text();self.assertIn('https://www.linkedin.com/in/ayush-bhushan-408174320/',html);self.assertIn('mailto:ayushbhushan132004@gmail.com',html)
  def test_assets(self):
   for x in d:
-   with Image.open(p/x['image']) as im:self.assertEqual(im.size,(960,600))
+   with Image.open(p/x['image']) as im:self.assertGreaterEqual(im.width,160);self.assertGreaterEqual(im.height,83);im.verify()
  def test_github(self): self.assertTrue(all(x['repo'].startswith('https://github.com/Codewizard1312/') for x in d))
  def test_live(self): self.assertTrue(all(not x['live'] or x['verification'].startswith('HTTP 200') for x in d))
  def test_reduced_motion(self): self.assertIn('prefers-reduced-motion:reduce',(p/'style.css').read_text())
@@ -19,4 +19,13 @@ class PortfolioTests(unittest.TestCase):
  def test_resume(self): self.assertTrue((p/'assets/Ayush-Bhushan-Resume.pdf').read_bytes().startswith(b'%PDF'))
  def test_unique_ids(self):
   ids=re.findall(r'\bid="([^"]+)"',(p/'index.html').read_text());self.assertEqual(len(ids),len(set(ids)))
+ def test_filter_ui(self):
+  html=(p/'index.html').read_text(); js=(p/'script.js').read_text()
+  self.assertNotIn('Browse projects by technology',html);self.assertNotIn("#skills",js);self.assertIn('renderTools()',js)
+  for x in d:self.assertTrue(x['documentedTools'])
+ def test_journey(self):
+  html=(p/'index.html').read_text()
+  self.assertEqual(html.count('class="journey-column"'),3);self.assertEqual(html.count('class="credential-link"'),0);self.assertIn('Oracle AI Vector Search Certified Professional',html);self.assertIn('IBM SkillsBuild',html)
+  brands=json.loads((p/'brand-sources.json').read_text());self.assertTrue(all((p/x['image']).exists() for x in brands.values()))
 if __name__=='__main__':unittest.main(verbosity=2)
+

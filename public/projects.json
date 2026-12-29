@@ -26,7 +26,21 @@
     "limit": "See repository limitations and evaluation disclosures.",
     "live": "https://civicconnect-amber-mu.vercel.app/",
     "verification": "HTTP 200 \u00b7 CivicConnect | Smart Governance",
-    "image": "assets/CivicConnect.webp"
+    "image": "assets/CivicConnect.webp",
+    "documentedTools": [
+      "FastAPI",
+      "GitHub",
+      "Google Maps",
+      "JavaScript",
+      "Next.js",
+      "PostgreSQL",
+      "Python",
+      "scikit-learn",
+      "Scikit-learn",
+      "Supabase",
+      "TypeScript",
+      "Vercel"
+    ]
   },
   {
     "id": "TravelMate",
@@ -55,7 +69,17 @@
     "limit": "See repository limitations and evaluation disclosures.",
     "live": "https://travelmate-nine-tau.vercel.app",
     "verification": "HTTP 200 \u00b7 TravelMate \u00b7 Your travel workspace",
-    "image": "assets/TravelMate.webp"
+    "image": "assets/TravelMate.webp",
+    "documentedTools": [
+      "GitHub",
+      "Google Maps",
+      "JavaScript",
+      "NumPy",
+      "Python",
+      "Ridge",
+      "Scikit-learn",
+      "Vercel"
+    ]
   },
   {
     "id": "ReturnGuard",
@@ -83,7 +107,13 @@
     "limit": "See repository limitations and evaluation disclosures.",
     "live": "https://returnguard-portfolio.rubyaspen2048.chatgpt.site",
     "verification": "HTTP 200 \u00b7 ReturnGuard \u2014 Governed refunds",
-    "image": "assets/ReturnGuard.webp"
+    "image": "assets/ReturnGuard.webp",
+    "documentedTools": [
+      "GitHub",
+      "JavaScript",
+      "Logistic regression",
+      "Python"
+    ]
   },
   {
     "id": "CommercePilot",
@@ -112,7 +142,22 @@
     "limit": "See repository limitations and evaluation disclosures.",
     "live": "https://commercepilot-three.vercel.app/",
     "verification": "HTTP 200 \u00b7 CommercePilot \u2014 Your smarter storefront",
-    "image": "assets/CommercePilot.webp"
+    "image": "assets/CommercePilot.webp",
+    "documentedTools": [
+      "Docker",
+      "FastAPI",
+      "GitHub",
+      "Next.js",
+      "Python",
+      "React",
+      "Recharts",
+      "Scikit-learn",
+      "SQLite",
+      "Supabase",
+      "TF-IDF",
+      "TypeScript",
+      "Vercel"
+    ]
   },
   {
     "id": "AutoPulse",
@@ -141,7 +186,21 @@
     "limit": "See repository limitations and evaluation disclosures.",
     "live": "https://autopulse-vehicle-health.vercel.app",
     "verification": "HTTP 200 \u00b7 AutoPulse \u2014 Vehicle health",
-    "image": "assets/AutoPulse.webp"
+    "image": "assets/AutoPulse.webp",
+    "documentedTools": [
+      "FastAPI",
+      "GitHub",
+      "Next.js",
+      "NumPy",
+      "OCR",
+      "PostgreSQL",
+      "Python",
+      "React",
+      "Scikit-learn",
+      "Supabase",
+      "TypeScript",
+      "Vercel"
+    ]
   },
   {
     "id": "episcope-360-covid19-intelligence",
@@ -170,7 +229,14 @@
     "limit": "See source repository for implementation and limitations.",
     "live": "",
     "verification": "No documented public URL",
-    "image": "assets/episcope-360-covid19-intelligence.webp"
+    "image": "assets/episcope-360-covid19-intelligence.webp",
+    "documentedTools": [
+      "DuckDB",
+      "GitHub",
+      "Python",
+      "SQL",
+      "Tableau"
+    ]
   },
   {
     "id": "aegis-360-defence-intelligence",
@@ -199,7 +265,14 @@
     "limit": "See repository limitations and evaluation disclosures.",
     "live": "https://codewizard1312.github.io/aegis-360-defence-intelligence/",
     "verification": "HTTP 200 \u00b7 AEGIS 360 \u2014 Defence &amp; Strategic Economic Intelligence",
-    "image": "assets/aegis-360-defence-intelligence.webp"
+    "image": "assets/aegis-360-defence-intelligence.webp",
+    "documentedTools": [
+      "DuckDB",
+      "GitHub",
+      "Python",
+      "SQL",
+      "Tableau"
+    ]
   },
   {
     "id": "RiskLens",
@@ -222,7 +295,20 @@
     "limit": "See source repository for implementation and limitations.",
     "live": "",
     "verification": "No documented public URL",
-    "image": "assets/RiskLens.webp"
+    "image": "assets/RiskLens.webp",
+    "documentedTools": [
+      "Excel",
+      "GitHub",
+      "Jupyter",
+      "NumPy",
+      "Pandas",
+      "PostgreSQL",
+      "Power BI",
+      "Python",
+      "Scikit-learn",
+      "Tableau",
+      "XGBoost"
+    ]
   },
   {
     "id": "InstaPulse-360",
@@ -251,7 +337,19 @@
     "limit": "See source repository for implementation and limitations.",
     "live": "",
     "verification": "No documented public URL",
-    "image": "assets/InstaPulse-360.webp"
+    "image": "assets/InstaPulse-360.webp",
+    "documentedTools": [
+      "DAX",
+      "FastAPI",
+      "GitHub",
+      "PostgreSQL",
+      "Power BI",
+      "Python",
+      "Scikit-learn",
+      "SQL",
+      "SQLite",
+      "Supabase"
+    ]
   },
   {
     "id": "sonicwave",
@@ -280,7 +378,24 @@
     "limit": "See source repository for implementation and limitations.",
     "live": "https://sonicwave-web.vercel.app",
     "verification": "HTTP 200 \u00b7 SonicWave \u2014 Your Music. Your Mood. Your World.",
-    "image": "assets/sonicwave.webp"
+    "image": "assets/sonicwave.webp",
+    "documentedTools": [
+      "Docker",
+      "FastAPI",
+      "GitHub",
+      "Next.js",
+      "NumPy",
+      "Pandas",
+      "PostgreSQL",
+      "Python",
+      "React",
+      "Recharts",
+      "scikit-learn",
+      "Scikit-learn",
+      "Supabase",
+      "TypeScript",
+      "Vercel"
+    ]
   },
   {
     "id": "sentinel-bharat",
@@ -309,7 +424,20 @@
     "limit": "See repository limitations and evaluation disclosures.",
     "live": "https://sentinel-bharat.vercel.app",
     "verification": "HTTP 200 \u00b7 Sentinel Bharat \u2014 Detect Early. Alert Instantly. Protect Lives.",
-    "image": "assets/sentinel-bharat.webp"
+    "image": "assets/sentinel-bharat.webp",
+    "documentedTools": [
+      "GitHub",
+      "MapLibre",
+      "Next.js",
+      "PostGIS",
+      "PostgreSQL",
+      "Python",
+      "React Native",
+      "Scikit-learn",
+      "Supabase",
+      "TypeScript",
+      "Vercel"
+    ]
   },
   {
     "id": "GymFlowAI",
@@ -322,9 +450,9 @@
       "scikit-learn",
       "PostgreSQL"
     ],
-    "imagePath": "",
+    "imagePath": "User-provided portfolio screenshot (2026-12-29)",
     "candidate": "https://gymflowai-web.vercel.app",
-    "imageType": "Original project cover",
+    "imageType": "User-provided project thumbnail",
     "repo": "https://github.com/Codewizard1312/GymFlowAI",
     "branch": "main",
     "features": [
@@ -338,7 +466,21 @@
     "limit": "See source repository for implementation and limitations.",
     "live": "https://gymflowai-web.vercel.app",
     "verification": "HTTP 200 \u00b7 GymFlow AI \u2014 Intelligent Multi-Tenant Gym Management",
-    "image": "assets/GymFlowAI.webp"
+    "image": "assets/GymFlowAI.webp",
+    "documentedTools": [
+      "FastAPI",
+      "GitHub",
+      "Next.js",
+      "NumPy",
+      "PostgreSQL",
+      "Python",
+      "scikit-learn",
+      "Scikit-learn",
+      "SQLite",
+      "Supabase",
+      "TypeScript",
+      "Vercel"
+    ]
   },
   {
     "id": "careerpilot-ai",
@@ -351,9 +493,9 @@
       "LangGraph",
       "pgvector"
     ],
-    "imagePath": "",
+    "imagePath": "User-provided portfolio screenshot (2026-12-29)",
     "candidate": "https://careerpilot-ai-web-sepia.vercel.app",
-    "imageType": "Original project cover",
+    "imageType": "User-provided project thumbnail",
     "repo": "https://github.com/Codewizard1312/careerpilot-ai",
     "branch": "main",
     "features": [
@@ -367,7 +509,21 @@
     "limit": "See repository limitations and evaluation disclosures.",
     "live": "https://careerpilot-ai-web-sepia.vercel.app",
     "verification": "HTTP 200 \u00b7 CareerPilot AI \u2014 Conversational Career Discovery &amp; Semantic Job Search",
-    "image": "assets/careerpilot-ai.webp"
+    "image": "assets/careerpilot-ai.webp",
+    "documentedTools": [
+      "Docker",
+      "FastAPI",
+      "GitHub",
+      "LangGraph",
+      "Next.js",
+      "pgvector",
+      "PostgreSQL",
+      "Python",
+      "SQLite",
+      "Supabase",
+      "TypeScript",
+      "Vercel"
+    ]
   },
   {
     "id": "SwasthyaSetu",
@@ -396,7 +552,21 @@
     "limit": "See source repository for implementation and limitations.",
     "live": "https://swasthyasetu-web-beta.vercel.app",
     "verification": "HTTP 200 \u00b7 SwasthyaSetu \u2014 Clinical Intelligence Suite",
-    "image": "assets/SwasthyaSetu.webp"
+    "image": "assets/SwasthyaSetu.webp",
+    "documentedTools": [
+      "Docker",
+      "FastAPI",
+      "GitHub",
+      "Pandas",
+      "Python",
+      "React",
+      "scikit-learn",
+      "Scikit-learn",
+      "SQLite",
+      "TypeScript",
+      "Vercel",
+      "XGBoost"
+    ]
   },
   {
     "id": "RideWise",
@@ -409,9 +579,9 @@
       "React Native",
       "PostgreSQL"
     ],
-    "imagePath": "",
+    "imagePath": "User-provided portfolio screenshot (2026-12-29)",
     "candidate": "https://ridewise-web.vercel.app",
-    "imageType": "Original project cover",
+    "imageType": "User-provided project thumbnail",
     "repo": "https://github.com/Codewizard1312/RideWise",
     "branch": "main",
     "features": [
@@ -425,7 +595,20 @@
     "limit": "See source repository for implementation and limitations.",
     "live": "https://ridewise-web.vercel.app",
     "verification": "HTTP 200 \u00b7 RideWise \u2014 Compare. Choose. Save.",
-    "image": "assets/RideWise.webp"
+    "image": "assets/RideWise.webp",
+    "documentedTools": [
+      "Docker",
+      "FastAPI",
+      "GitHub",
+      "Google Maps",
+      "Next.js",
+      "PostgreSQL",
+      "Python",
+      "React",
+      "React Native",
+      "Supabase",
+      "TypeScript"
+    ]
   },
   {
     "id": "AttendVision-AI",
@@ -438,9 +621,9 @@
       "ONNX",
       "Flutter"
     ],
-    "imagePath": "",
+    "imagePath": "User-provided portfolio screenshot (2026-12-29)",
     "candidate": "https://attend-vision-ai-five.vercel.app",
-    "imageType": "Original project cover",
+    "imageType": "User-provided project thumbnail",
     "repo": "https://github.com/Codewizard1312/AttendVision-AI",
     "branch": "main",
     "features": [
@@ -454,6 +637,21 @@
     "limit": "See repository limitations and evaluation disclosures.",
     "live": "https://attend-vision-ai-five.vercel.app",
     "verification": "HTTP 200 \u00b7 AttendVision AI \u2014 Enterprise Campus Attendance",
-    "image": "assets/AttendVision-AI.webp"
+    "image": "assets/AttendVision-AI.webp",
+    "documentedTools": [
+      "Docker",
+      "FastAPI",
+      "Flutter",
+      "GitHub",
+      "Next.js",
+      "ONNX",
+      "OpenCV",
+      "PostgreSQL",
+      "Python",
+      "SQLite",
+      "Supabase",
+      "TypeScript",
+      "Vercel"
+    ]
   }
 ]

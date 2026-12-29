@@ -7,3 +7,11 @@
 - Quote reveals name on hover or tap. Confirmed LinkedIn, GitHub and public contact email supplied by the user.
 - 12/12 source tests passed and JavaScript syntax checks passed. GitHub Actions passed. Vercel production deployment is READY and 33/33 live file responses exactly matched the local source, including all 28 logos. Main-branch read-back confirmed 16 projects and 28 logos. Interactive browser and mobile visual testing were not rerun for this revision.
 - Source is HTML/CSS/JavaScript, not Next.js. Prior missing visual, Lighthouse and autonomous reselection requirements remain outside this requested revision.
+
+
+## Portfolio v3
+- 14/14 source tests and JS syntax validation passed.
+- 16 projects preserved. Four user-provided thumbnail images replace original covers; low-resolution source preserved.
+- Technology results are mapped to documented stacks and README references; explicitly unprovisioned technologies excluded. No independent claim that every optional integration is live.
+- Experience/internship/certification columns, 16 rotating cards, five user-selected credentials. No dates or links on certification cards, per user instructions. Verified issuer marks used where available; other entries use organization names.
+- Local Chromium executable unavailable; production interaction checks pending.
