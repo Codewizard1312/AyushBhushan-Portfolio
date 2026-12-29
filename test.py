@@ -37,5 +37,7 @@ class PortfolioTests(unittest.TestCase):
   html=(p/'index.html').read_text();js=(p/'script.js').read_text()
   for quote in ['Transforming','From ideas to impact.','Two disciplines.','Learning by building.','build something meaningful','quoteReveal']:self.assertNotIn(quote,html)
   self.assertNotIn('quoteReveal',js);self.assertIn('hero-name',html)
+ def test_supplied_brand_and_resume_buttons(self):
+  html=(p/'index.html').read_text();self.assertNotIn('Download resume',html);self.assertNotIn('assets/Ayush-Bhushan-Resume.pdf',html);self.assertEqual(html.count('src="assets/logos/manav-rachna.webp"'),8);self.assertNotIn('src="assets/logos/manav-rachna.png"',html)
 if __name__=='__main__':unittest.main(verbosity=2)
 
