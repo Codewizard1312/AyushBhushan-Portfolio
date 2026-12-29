@@ -25,7 +25,7 @@ class PortfolioTests(unittest.TestCase):
   for x in d:self.assertTrue(x['documentedTools'])
  def test_journey(self):
   html=(p/'index.html').read_text()
-  self.assertIn('id="roadmapProgress"',html);self.assertEqual(html.count('class="roadmap-stop"'),7);self.assertEqual(html.count('data-lane="internship"'),2);self.assertEqual(html.count('data-lane="experience"'),5);self.assertIn('class="roadmap-lanes"',html);self.assertIn('Manav Rachna Student',html);self.assertIn('YBI Foundation Intern',html);self.assertIn('id="certifications"',html)
+  self.assertIn('id="roadmapProgress"',html);self.assertEqual(html.count('class="roadmap-stop"'),6);self.assertEqual(html.count('data-lane="internship"'),2);self.assertEqual(html.count('data-lane="experience"'),4);self.assertIn('class="roadmap-lanes"',html);self.assertIn('Manav Rachna Student',html);self.assertIn('YBI Foundation Intern',html);self.assertIn('id="certifications"',html)
   cert=html.split('<section id="certifications"')[1].split('</section>')[0]
   self.assertEqual(cert.count('class="flip-card"'),5);self.assertNotIn('flip-meta',cert);self.assertNotIn('credential-link',cert);self.assertIn('Oracle AI Vector Search Certified Professional',cert);self.assertIn('IBM SkillsBuild',cert)
   brands=json.loads((p/'brand-sources.json').read_text());self.assertTrue(all((p/x['image']).exists() for x in brands.values()))
@@ -44,5 +44,11 @@ class PortfolioTests(unittest.TestCase):
   for path in ['assets/achievements/idea-storm.webp','assets/achievements/research-competition.webp','assets/achievements/kidney-book.webp','assets/logos/mrac.webp','assets/logos/ybi.webp','assets/logos/eduskills.webp','assets/logos/fossee.webp']:
    self.assertIn(path,html);self.assertTrue((p/path).is_file())
    with Image.open(p/path) as im:im.verify()
+ def test_removed_stats_and_mrac_role(self):
+  html=(p/'index.html').read_text();js=(p/'script.js').read_text();self.assertNotIn('class="stats wrap"',html);self.assertNotIn("$('#projectCount')",js);self.assertNotIn("$('#liveCount')",js);self.assertNotIn('Executive Committee Member',html);self.assertIn('Technical Lead',html);self.assertIn('10+ Hackathons',html);self.assertIn('assets/logos/microsoft.svg',html);self.assertIn('assets/logos/hackathon.webp',html)
+ def test_high_resolution_thumbnails(self):
+  for item in d:
+   if item['id'] in {'AttendVision-AI','GymFlowAI','RideWise','careerpilot-ai'}:
+    with Image.open(p/item['image']) as im:self.assertGreaterEqual(im.width,1200);im.verify()
 if __name__=='__main__':unittest.main(verbosity=2)
 

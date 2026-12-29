@@ -75,5 +75,19 @@
     "image": "assets/logos/mrac.webp",
     "source": "User-supplied image, 2026-12-30",
     "note": "Club logo supplied by user; replaces institutional placeholder on MRAC leadership cards."
+  },
+  "hackathon": {
+    "name": "Hackathon mark",
+    "slug": "hackathon",
+    "image": "assets/logos/hackathon.webp",
+    "source": "User-supplied image, 2026-12-30",
+    "note": "Event identity not specified; displayed as the supplied hackathon mark."
+  },
+  "microsoft": {
+    "name": "Microsoft",
+    "slug": "microsoft",
+    "image": "assets/logos/microsoft.svg",
+    "source": "https://github.com/gilbarbara/logos/blob/main/logos/microsoft.svg",
+    "note": "Microsoft brand mark displayed at user request; no sponsorship or affiliation claim."
   }
 }

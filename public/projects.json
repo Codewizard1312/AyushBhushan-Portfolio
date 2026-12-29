@@ -25,7 +25,7 @@
     "doc": "README reviewed",
     "limit": "See repository limitations and evaluation disclosures.",
     "live": "https://civicconnect-amber-mu.vercel.app/",
-    "verification": "HTTP 200 \u00b7 CivicConnect | Smart Governance",
+    "verification": "HTTP 200 · CivicConnect | Smart Governance",
     "image": "assets/CivicConnect.webp",
     "documentedTools": [
       "FastAPI",
@@ -68,7 +68,7 @@
     "doc": "README reviewed",
     "limit": "See repository limitations and evaluation disclosures.",
     "live": "https://travelmate-nine-tau.vercel.app",
-    "verification": "HTTP 200 \u00b7 TravelMate \u00b7 Your travel workspace",
+    "verification": "HTTP 200 · TravelMate · Your travel workspace",
     "image": "assets/TravelMate.webp",
     "documentedTools": [
       "GitHub",
@@ -106,7 +106,7 @@
     "doc": "README reviewed",
     "limit": "See repository limitations and evaluation disclosures.",
     "live": "https://returnguard-portfolio.rubyaspen2048.chatgpt.site",
-    "verification": "HTTP 200 \u00b7 ReturnGuard \u2014 Governed refunds",
+    "verification": "HTTP 200 · ReturnGuard — Governed refunds",
     "image": "assets/ReturnGuard.webp",
     "documentedTools": [
       "GitHub",
@@ -141,7 +141,7 @@
     "doc": "README reviewed",
     "limit": "See repository limitations and evaluation disclosures.",
     "live": "https://commercepilot-three.vercel.app/",
-    "verification": "HTTP 200 \u00b7 CommercePilot \u2014 Your smarter storefront",
+    "verification": "HTTP 200 · CommercePilot — Your smarter storefront",
     "image": "assets/CommercePilot.webp",
     "documentedTools": [
       "Docker",
@@ -177,7 +177,7 @@
     "branch": "main",
     "features": [
       "Multi-vehicle garage, editing and deletion, petrol/diesel/CNG/hybrid/EV categories, manual service intervals.",
-      "Overview with transparent 0\u2013100 assessment, known-data coverage, component observations, fuel and expenditure charts, outstanding reminders.",
+      "Overview with transparent 0–100 assessment, known-data coverage, component observations, fuel and expenditure charts, outstanding reminders.",
       "Rule-based maintenance schedule and manual odometer/time intervals plus a trained experimental synthetic maintenance risk model, not a prediction of exact breakdowns.",
       "Full-tank fuel calculations accounting for partial fills, fuel cost records, service records, expense tracking and CSV export.",
       "Microphone/audio upload, actual waveform and spectral energy, quality validation, and experimental synthetic-trained audio classification with a signal-feature screen; uploads stay local."
@@ -185,7 +185,7 @@
     "doc": "README reviewed",
     "limit": "See repository limitations and evaluation disclosures.",
     "live": "https://autopulse-vehicle-health.vercel.app",
-    "verification": "HTTP 200 \u00b7 AutoPulse \u2014 Vehicle health",
+    "verification": "HTTP 200 · AutoPulse — Vehicle health",
     "image": "assets/AutoPulse.webp",
     "documentedTools": [
       "FastAPI",
@@ -221,7 +221,7 @@
     "features": [
       "Historical Surveillance Data: Reflects WHO-reported counts through 2026-12-06; NOT real-time monitoring or clinical/diagnostic accuracy.",
       "Surveillance Completeness Shift: Non-null weekly country case reporting dropped from 93.2% (2021) to 27.9% (2026).",
-      "CFR \u2260 IFR: Reported Case-Fatality Ratio divides reported deaths by reported cases and excludes untested/asymptomatic infections.",
+      "CFR ≠ IFR: Reported Case-Fatality Ratio divides reported deaths by reported cases and excludes untested/asymptomatic infections.",
       "No Patient Recovery Counts: WHO global data contains no recovery counts; Dashboard 11 measures trend decline from historical peak.",
       "Forecasting Scope: Historical modeling experiment only. India's final 26w window contained all-zero/null reports and is disclosed honestly."
     ],
@@ -257,14 +257,14 @@
     "features": [
       "Global Defence Spending (2025): $2,837.6B nominal ($2,085.6B constant 2015 USD, US-CPI/GDP-deflator chained), equivalent to 2.46% of global GDP across 149 reporting economies (official WB/SIPRI WLD aggregate: $2,856.0B, 0.64% gap ",
       "Top 5 Economies (2025): USA $954.4B (3.12% GDP, 33.6% global share), China $335.5B (1.72% GDP, 11.8%), Russia $190.4B (7.50% GDP, 6.7%), Germany $113.6B (2.27% GDP, 4.0%), India $92.1B (2.30% GDP, 3.2%).",
-      "India Strategic Trajectory: Union Budget Defence BE expanded from \u20b92.29 lakh cr (FY 2014\u201315) to \u20b97.85 lakh cr (FY 2026\u201327 BE, +15.19% YoY); domestic defence production reached \u20b91.78 lakh cr (FY 2025\u201326) and defence exports climbed",
+      "India Strategic Trajectory: Union Budget Defence BE expanded from ₹2.29 lakh cr (FY 2014–15) to ₹7.85 lakh cr (FY 2026–27 BE, +15.19% YoY); domestic defence production reached ₹1.78 lakh cr (FY 2025–26) and defence exports climbed",
       "Global Arms Industry: SIPRI Top 100 aggregate arms revenues climbed from $524B (2019) to a record $766B (2025, +7.7% real YoY); Indian DPSUs HAL (#48, $4.01B) and BEL (#62, $2.70B) featured among cited Top 100 primes.",
-      "Arms Trade Concentration (SIPRI TIV, 2015\u20132025 cumulative): Top 5 exporters led by USA (125,734M TIV), Russia (45,535M), France (29,742M), China (18,185M), Germany (18,101M). Top importers led by Saudi Arabia (28,859M), India (28,"
+      "Arms Trade Concentration (SIPRI TIV, 2015–2025 cumulative): Top 5 exporters led by USA (125,734M TIV), Russia (45,535M), France (29,742M), China (18,185M), Germany (18,101M). Top importers led by Saudi Arabia (28,859M), India (28,"
     ],
     "doc": "README reviewed",
     "limit": "See repository limitations and evaluation disclosures.",
     "live": "https://codewizard1312.github.io/aegis-360-defence-intelligence/",
-    "verification": "HTTP 200 \u00b7 AEGIS 360 \u2014 Defence &amp; Strategic Economic Intelligence",
+    "verification": "HTTP 200 · AEGIS 360 — Defence &amp; Strategic Economic Intelligence",
     "image": "assets/aegis-360-defence-intelligence.webp",
     "documentedTools": [
       "DuckDB",
@@ -377,7 +377,7 @@
     "doc": "README reviewed",
     "limit": "See source repository for implementation and limitations.",
     "live": "https://sonicwave-web.vercel.app",
-    "verification": "HTTP 200 \u00b7 SonicWave \u2014 Your Music. Your Mood. Your World.",
+    "verification": "HTTP 200 · SonicWave — Your Music. Your Mood. Your World.",
     "image": "assets/sonicwave.webp",
     "documentedTools": [
       "Docker",
@@ -423,7 +423,7 @@
     "doc": "README reviewed",
     "limit": "See repository limitations and evaluation disclosures.",
     "live": "https://sentinel-bharat.vercel.app",
-    "verification": "HTTP 200 \u00b7 Sentinel Bharat \u2014 Detect Early. Alert Instantly. Protect Lives.",
+    "verification": "HTTP 200 · Sentinel Bharat — Detect Early. Alert Instantly. Protect Lives.",
     "image": "assets/sentinel-bharat.webp",
     "documentedTools": [
       "GitHub",
@@ -450,9 +450,9 @@
       "scikit-learn",
       "PostgreSQL"
     ],
-    "imagePath": "User-provided portfolio screenshot (2026-12-29)",
+    "imagePath": "User-provided portfolio thumbnail (2026-12-30)",
     "candidate": "https://gymflowai-web.vercel.app",
-    "imageType": "User-provided project thumbnail",
+    "imageType": "User-provided high-resolution project thumbnail",
     "repo": "https://github.com/Codewizard1312/GymFlowAI",
     "branch": "main",
     "features": [
@@ -465,7 +465,7 @@
     "doc": "README reviewed",
     "limit": "See source repository for implementation and limitations.",
     "live": "https://gymflowai-web.vercel.app",
-    "verification": "HTTP 200 \u00b7 GymFlow AI \u2014 Intelligent Multi-Tenant Gym Management",
+    "verification": "HTTP 200 · GymFlow AI — Intelligent Multi-Tenant Gym Management",
     "image": "assets/GymFlowAI.webp",
     "documentedTools": [
       "FastAPI",
@@ -493,13 +493,13 @@
       "LangGraph",
       "pgvector"
     ],
-    "imagePath": "User-provided portfolio screenshot (2026-12-29)",
+    "imagePath": "User-provided portfolio thumbnail (2026-12-30)",
     "candidate": "https://careerpilot-ai-web-sepia.vercel.app",
-    "imageType": "User-provided project thumbnail",
+    "imageType": "User-provided high-resolution project thumbnail",
     "repo": "https://github.com/Codewizard1312/careerpilot-ai",
     "branch": "main",
     "features": [
-      "Conversational AI Career Agent (/agent): 9-node LangGraph StateGraph with 12 schema-validated, user-authorised tools, multi-turn constraint persistence in PostgreSQL (Delhi \u2192 Only remote ones \u2192 \u20b925,000 \u2192 Save the second job), prom",
+      "Conversational AI Career Agent (/agent): 9-node LangGraph StateGraph with 12 schema-validated, user-authorised tools, multi-turn constraint persistence in PostgreSQL (Delhi → Only remote ones → ₹25,000 → Save the second job), prom",
       "Hybrid Semantic Job Search (/jobs): Combines PostgreSQL tsvector GIN full-text search with pgvector HNSW cosine similarity via Reciprocal Rank Fusion (k = 60), gated by deterministic SQL hard filters (location, work mode, employme",
       "Resume Intelligence (/resume): PDF (pdfplumber) and DOCX (python-docx) upload with binary signature checks, untrusted-data isolation, Pydantic structured extraction, human review/edit before profile sync, evidence-based suggestion",
       "Personalised Recommendations (/recommendations): Transparent 6-factor ranking (35% semantic, 30% skill match, 15% role fit, 10% experience, 5% location/mode, 5% freshness) with strict eligibility filtering, feedback loops (interes",
@@ -508,7 +508,7 @@
     "doc": "README reviewed",
     "limit": "See repository limitations and evaluation disclosures.",
     "live": "https://careerpilot-ai-web-sepia.vercel.app",
-    "verification": "HTTP 200 \u00b7 CareerPilot AI \u2014 Conversational Career Discovery &amp; Semantic Job Search",
+    "verification": "HTTP 200 · CareerPilot AI — Conversational Career Discovery &amp; Semantic Job Search",
     "image": "assets/careerpilot-ai.webp",
     "documentedTools": [
       "Docker",
@@ -551,7 +551,7 @@
     "doc": "README reviewed",
     "limit": "See source repository for implementation and limitations.",
     "live": "https://swasthyasetu-web-beta.vercel.app",
-    "verification": "HTTP 200 \u00b7 SwasthyaSetu \u2014 Clinical Intelligence Suite",
+    "verification": "HTTP 200 · SwasthyaSetu — Clinical Intelligence Suite",
     "image": "assets/SwasthyaSetu.webp",
     "documentedTools": [
       "Docker",
@@ -579,9 +579,9 @@
       "React Native",
       "PostgreSQL"
     ],
-    "imagePath": "User-provided portfolio screenshot (2026-12-29)",
+    "imagePath": "User-provided portfolio thumbnail (2026-12-30)",
     "candidate": "https://ridewise-web.vercel.app",
-    "imageType": "User-provided project thumbnail",
+    "imageType": "User-provided high-resolution project thumbnail",
     "repo": "https://github.com/Codewizard1312/RideWise",
     "branch": "main",
     "features": [
@@ -594,7 +594,7 @@
     "doc": "README reviewed",
     "limit": "See source repository for implementation and limitations.",
     "live": "https://ridewise-web.vercel.app",
-    "verification": "HTTP 200 \u00b7 RideWise \u2014 Compare. Choose. Save.",
+    "verification": "HTTP 200 · RideWise — Compare. Choose. Save.",
     "image": "assets/RideWise.webp",
     "documentedTools": [
       "Docker",
@@ -621,9 +621,9 @@
       "ONNX",
       "Flutter"
     ],
-    "imagePath": "User-provided portfolio screenshot (2026-12-29)",
+    "imagePath": "User-provided portfolio thumbnail (2026-12-30)",
     "candidate": "https://attend-vision-ai-five.vercel.app",
-    "imageType": "User-provided project thumbnail",
+    "imageType": "User-provided high-resolution project thumbnail",
     "repo": "https://github.com/Codewizard1312/AttendVision-AI",
     "branch": "main",
     "features": [
@@ -636,7 +636,7 @@
     "doc": "README reviewed",
     "limit": "See repository limitations and evaluation disclosures.",
     "live": "https://attend-vision-ai-five.vercel.app",
-    "verification": "HTTP 200 \u00b7 AttendVision AI \u2014 Enterprise Campus Attendance",
+    "verification": "HTTP 200 · AttendVision AI — Enterprise Campus Attendance",
     "image": "assets/AttendVision-AI.webp",
     "documentedTools": [
       "Docker",
