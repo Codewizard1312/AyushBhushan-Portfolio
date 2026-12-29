@@ -28,3 +28,6 @@
 
 ## User logo and resume-button update
 - Supplied Manav Rachna logo used byte-for-byte in all eight front/back references. Removed resume-download controls from hero and contact; the existing resume PDF remains stored. 17/17 source tests passed. Production deployment dpl_3FjvpV699N1GHjQTnhrwNrWFphwC is READY. Live homepage and supplied logo both returned HTTP 200; live HTML contains exactly eight logo references and no resume buttons or PDF links.
+
+## User-supplied achievement and organization images
+- All seven exact WebP images added: Idea Storm, research competition, kidney book screenshot, FOSSEE, MRAC, YBI and EduSkills. University brand remains on education only. MRAC research internship removed; two internships and five experience/education milestones remain. Kidney research marked Book Chapter No. 13 · Co-author, with the supplied book title; independent publication status remains unconfirmed. 18/18 source checks and JS syntax passed. Production verification pending.

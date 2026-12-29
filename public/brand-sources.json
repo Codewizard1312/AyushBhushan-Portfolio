@@ -46,27 +46,34 @@
     "slug": "manav-rachna",
     "image": "assets/logos/manav-rachna.webp",
     "source": "User-supplied Manav Rachna logo, 2026-12-30",
-    "note": "Original supplied image; institutional mark for university and affiliated MRAC roles."
+    "note": "Original supplied image; university education entry only."
   },
   "ybi": {
-    "name": "ybi",
+    "name": "YBI Foundation",
     "slug": "ybi",
-    "image": "assets/logos/ybi.png",
-    "source": "https://yourstory.com/companies/ybi-foundation",
-    "note": "Company profile mark."
+    "image": "assets/logos/ybi.webp",
+    "source": "User-supplied image, 2026-12-30",
+    "note": "Orange YBI logo supplied by user."
   },
   "eduskills": {
-    "name": "eduskills",
+    "name": "EduSkills Academy",
     "slug": "eduskills",
-    "image": "assets/logos/eduskills.jpg",
-    "source": "https://grietsdc.in/agreements.html",
-    "note": "Institution partner page foundation emblem."
+    "image": "assets/logos/eduskills.webp",
+    "source": "User-supplied image, 2026-12-30",
+    "note": "Supplied EduSkills Academy mark for the existing EduSkills internship."
   },
   "fossee": {
-    "name": "fossee",
+    "name": "IIT Bombay FOSSEE",
     "slug": "fossee",
-    "image": "assets/logos/fossee.png",
-    "source": "https://suchinton.github.io/portfolio/fossee/",
-    "note": "Program and institution marks as reproduced by a former participant."
+    "image": "assets/logos/fossee.webp",
+    "source": "User-supplied image, 2026-12-30",
+    "note": "Supplied combined IIT Bombay and FOSSEE mark."
+  },
+  "mrac": {
+    "name": "MRAC",
+    "slug": "mrac",
+    "image": "assets/logos/mrac.webp",
+    "source": "User-supplied image, 2026-12-30",
+    "note": "Club logo supplied by user; replaces institutional placeholder on MRAC leadership cards."
   }
 }
