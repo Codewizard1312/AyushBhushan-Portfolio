@@ -6,7 +6,7 @@ class PortfolioTests(unittest.TestCase):
  def test_exclusions(self): self.assertFalse(set(x['id'] for x in d)&{'MonsoonIQ-MANAV-RACHNA','TechFusion-VAPT-Report','crime_management_system','DocuMind'})
  def test_logo_assets(self):
   logos=json.loads((p/'tools.json').read_text());self.assertGreaterEqual(len(logos),37);self.assertTrue(all((p/x['image']).exists() for x in logos))
- def test_flip_cards(self): self.assertEqual(len(re.findall(r'class="flip-card(?: [^"]+)?"',(p/'index.html').read_text())),17)
+ def test_flip_cards(self): self.assertEqual(len(re.findall(r'class="flip-card(?: [^"]+)?"',(p/'index.html').read_text())),16)
  def test_contacts(self):
   html=(p/'index.html').read_text();self.assertIn('https://www.linkedin.com/in/ayush-bhushan-408174320/',html);self.assertIn('mailto:ayushbhushan132004@gmail.com',html)
  def test_assets(self):
@@ -25,7 +25,7 @@ class PortfolioTests(unittest.TestCase):
   for x in d:self.assertTrue(x['documentedTools'])
  def test_journey(self):
   html=(p/'index.html').read_text()
-  self.assertIn('id="roadmapProgress"',html);self.assertEqual(html.count('class="roadmap-stop"'),7);self.assertEqual(html.count('data-lane="internship"'),2);self.assertEqual(html.count('data-lane="experience"'),5);self.assertIn('class="roadmap-lanes"',html);self.assertIn('Manav Rachna Student',html);self.assertIn('YBI Foundation Intern',html);self.assertIn('id="certifications"',html)
+  self.assertIn('id="roadmapProgress"',html);self.assertEqual(html.count('class="roadmap-stop"'),6);self.assertEqual(html.count('data-lane="internship"'),2);self.assertEqual(html.count('data-lane="experience"'),4);self.assertIn('class="roadmap-lanes"',html);self.assertIn('Manav Rachna Student',html);self.assertIn('YBI Foundation Intern',html);self.assertNotIn('Advanced Python Workshop',html);self.assertIn('id="certifications"',html)
   cert=html.split('<section id="certifications"')[1].split('</section>')[0]
   self.assertEqual(cert.count('class="flip-card"'),5);self.assertNotIn('flip-meta',cert);self.assertNotIn('credential-link',cert);self.assertIn('Oracle AI Vector Search Certified Professional',cert);self.assertIn('IBM SkillsBuild',cert)
   brands=json.loads((p/'brand-sources.json').read_text());self.assertTrue(all((p/x['image']).exists() for x in brands.values()))
@@ -41,7 +41,7 @@ class PortfolioTests(unittest.TestCase):
   html=(p/'index.html').read_text();self.assertNotIn('Download resume',html);self.assertNotIn('assets/Ayush-Bhushan-Resume.pdf',html);self.assertEqual(html.count('src="assets/logos/manav-rachna.webp"'),2);self.assertNotIn('src="assets/logos/manav-rachna.png"',html)
  def test_supplied_achievement_images(self):
   html=(p/'index.html').read_text();self.assertNotIn('aria-label="Research Internship:',html);self.assertIn('Book Chapter No. 13 · Co-author',html)
-  for path in ['assets/achievements/idea-storm.webp','assets/achievements/research-competition.webp','assets/achievements/kidney-book.webp','assets/logos/mrac.webp','assets/logos/ybi.webp','assets/logos/eduskills.webp','assets/logos/fossee.webp']:
+  for path in ['assets/achievements/idea-storm.webp','assets/achievements/research-competition.webp','assets/achievements/kidney-book.webp','assets/logos/mrac.webp','assets/logos/ybi.webp','assets/logos/eduskills.webp']:
    self.assertIn(path,html);self.assertTrue((p/path).is_file())
    with Image.open(p/path) as im:im.verify()
  def test_removed_stats_and_mrac_role(self):
