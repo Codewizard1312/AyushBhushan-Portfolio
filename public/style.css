@@ -68,3 +68,8 @@
 @media(max-width:760px){.achievement-card .flip-card,.achievement-card .flip-inner,.achievement-card .flip-face{min-height:340px}.achievement-image{height:175px}}
 
 .hackathon-brands{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.hackathon-logo{width:70px!important;height:70px!important;background:#07070d!important}.microsoft-logo{width:125px!important;height:48px!important;object-fit:contain;background:#fff;padding:8px!important}.hackathon-card .flip-title{font-size:clamp(1.7rem,3vw,2.4rem)}
+
+/* Preserve the hero frame; animate only the network inside it. */
+.roadmap .hackathon-card .flip-title{font-size:clamp(1.2rem,2.4vw,1.8rem)}
+.roadmap .hackathon-card .hackathon-logo{width:55px!important;height:55px!important}
+.roadmap .hackathon-card .microsoft-logo{width:110px!important;height:44px!important}

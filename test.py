@@ -25,7 +25,7 @@ class PortfolioTests(unittest.TestCase):
   for x in d:self.assertTrue(x['documentedTools'])
  def test_journey(self):
   html=(p/'index.html').read_text()
-  self.assertIn('id="roadmapProgress"',html);self.assertEqual(html.count('class="roadmap-stop"'),6);self.assertEqual(html.count('data-lane="internship"'),2);self.assertEqual(html.count('data-lane="experience"'),4);self.assertIn('class="roadmap-lanes"',html);self.assertIn('Manav Rachna Student',html);self.assertIn('YBI Foundation Intern',html);self.assertIn('id="certifications"',html)
+  self.assertIn('id="roadmapProgress"',html);self.assertEqual(html.count('class="roadmap-stop"'),7);self.assertEqual(html.count('data-lane="internship"'),2);self.assertEqual(html.count('data-lane="experience"'),5);self.assertIn('class="roadmap-lanes"',html);self.assertIn('Manav Rachna Student',html);self.assertIn('YBI Foundation Intern',html);self.assertIn('id="certifications"',html)
   cert=html.split('<section id="certifications"')[1].split('</section>')[0]
   self.assertEqual(cert.count('class="flip-card"'),5);self.assertNotIn('flip-meta',cert);self.assertNotIn('credential-link',cert);self.assertIn('Oracle AI Vector Search Certified Professional',cert);self.assertIn('IBM SkillsBuild',cert)
   brands=json.loads((p/'brand-sources.json').read_text());self.assertTrue(all((p/x['image']).exists() for x in brands.values()))
@@ -50,5 +50,12 @@ class PortfolioTests(unittest.TestCase):
   for item in d:
    if item['id'] in {'AttendVision-AI','GymFlowAI','RideWise','careerpilot-ai'}:
     with Image.open(p/item['image']) as im:self.assertGreaterEqual(im.width,1200);im.verify()
+ def test_hackathon_roadmap(self):
+  html=(p/'index.html').read_text();road=html.split('<ol class="roadmap-list">')[1].split('</ol>')[0]
+  self.assertEqual(road.count('10+ Hackathons: reveal details'),1);self.assertIn('2024 – Present',road);self.assertNotIn('hackathon-card',html.split('Research &amp; achievements')[1])
+ def test_hero_network(self):
+  js=(p/'script.js').read_text()
+  for token in ['networkNodes','networkEdges','animateNetwork','ResizeObserver','IntersectionObserver','visibilitychange','motion.matches','networkLastTime','requestAnimationFrame(animateNetwork)']:self.assertIn(token,js)
+  self.assertNotIn('tick++',js)
 if __name__=='__main__':unittest.main(verbosity=2)
 
