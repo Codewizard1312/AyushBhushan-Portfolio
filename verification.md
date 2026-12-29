@@ -14,4 +14,4 @@
 - 16 projects preserved. Four user-provided thumbnail images replace original covers; low-resolution source preserved.
 - Technology results are mapped to documented stacks and README references; explicitly unprovisioned technologies excluded. No independent claim that every optional integration is live.
 - Experience/internship/certification columns, 16 rotating cards, five user-selected credentials. No dates or links on certification cards, per user instructions. Verified issuer marks used where available; other entries use organization names.
-- Local Chromium executable unavailable; production interaction checks pending.
+- GitHub Actions Portfolio validation passed. Vercel production deployment dpl_F9TpwTcxWBYnLyuUMWvjiJLiUtb2 is READY and the public domain is aliased. Verified in a live desktop browser: Power BI marquee logo finds RiskLens and InstaPulse 360 (2/16), Python badge finds 16/16, Oracle card flips and reveals its detail, five certification cards have no dates or links, no completed images failed to load, and no page-level horizontal overflow was observed. Local Chromium unavailable; dedicated mobile browser testing was not performed.
