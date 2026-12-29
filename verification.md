@@ -21,3 +21,7 @@
 - Two expertise flip cards with authentic local tool logos and discipline-level project filters.
 - Eight career milestones in a responsive, scroll-progress roadmap; research and achievements retained separately. Five user-selected credentials in a dedicated section, without dates or links.
 - 16/16 automated source checks passed, and JavaScript syntax checked. Production browser verification pending.
+
+## Roadmap refinement
+- V4 production deployment dpl_5oduqgr6fRkNANari4eUPhqa4tFB READY and HTML, JS, CSS returned HTTP 200. GitHub Actions passed. 8 roadmap stops, 2 branded expertise flip cards and 5 separately displayed certifications without dates or links confirmed in live source.
+- Added labeled experience/education and internship lanes (5 and 3 milestones respectively), plus authentic sourced organization marks. The Manav Rachna institutional logo is used for affiliated MRAC entries, not claimed as the club logo. 16/16 local tests passed. Updated production deployment verification pending.

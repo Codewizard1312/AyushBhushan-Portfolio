@@ -42,3 +42,6 @@ No secrets, private repositories, personal address, phone number, personal photo
 
 ## Portfolio v4
 Direct section headings, two branded expertise flip cards, scroll-animated career roadmap, separate certification section. Gallery and existing projects unchanged.
+
+## Career roadmap refinements
+Separate experience and internship lanes share an animated scroll-driven path. Locally stored organization marks are documented in brand-sources.json.

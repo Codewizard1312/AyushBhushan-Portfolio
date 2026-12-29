@@ -45,3 +45,14 @@
 @media(max-width:1000px){.expertise-logos{grid-template-columns:repeat(2,minmax(0,1fr))}.expertise-flip,.expertise-flip .flip-inner,.expertise-flip .flip-face{min-height:480px}.certification-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.roadmap-line{left:13px}.roadmap-list{gap:14px}.roadmap-stop{grid-template-columns:26px minmax(0,1fr);gap:15px}.roadmap-node{grid-column:1}.roadmap-stop:nth-child(n) .credential-card{grid-column:2;grid-row:1}.roadmap-stop:nth-child(n) .credential-card:after{width:15px;left:-15px;right:auto}.expertise-flip,.expertise-flip .flip-inner,.expertise-flip .flip-face{min-height:440px}.certification-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.roadmap-reached .credential-card{animation:none}.roadmap-line>span,.roadmap-node{transition:none}.roadmap-line>span{transform:scaleY(1)!important}}
+
+/* Career lanes keep internships distinct within the connected roadmap. */
+.roadmap-lanes{display:grid;grid-template-columns:1fr 54px 1fr;gap:0;margin:0 0 18px;text-align:center}
+.roadmap-lanes h3:first-child{grid-column:1}.roadmap-lanes h3:last-child{grid-column:3}
+.roadmap-lanes h3{font-size:18px;font-weight:750;margin:0;padding:12px 10px;border:1px solid var(--line);background:var(--panel);border-radius:11px}
+.roadmap-stop[data-lane="experience"] .credential-card{grid-column:1;grid-row:1}
+.roadmap-stop[data-lane="internship"] .credential-card{grid-column:3;grid-row:1}
+.roadmap-stop[data-lane="experience"] .credential-card:after{left:auto;right:-20px}
+.roadmap-stop[data-lane="internship"] .credential-card:after{right:auto;left:-20px}
+.organization-logo{width:65px!important;height:52px!important;object-fit:contain;background:#fff}
+@media(max-width:760px){.roadmap-lanes{display:none}.roadmap-stop[data-lane] .credential-card{grid-column:2;grid-row:1}.roadmap-stop[data-lane] .credential-card:after{left:-15px;right:auto}}

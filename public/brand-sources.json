@@ -40,5 +40,33 @@
     "slug": "ibm",
     "image": "assets/logos/ibm.svg",
     "source": "https://github.com/gilbarbara/logos/blob/main/logos/ibm.svg"
+  },
+  "manav-rachna": {
+    "name": "manav-rachna",
+    "slug": "manav-rachna",
+    "image": "assets/logos/manav-rachna.png",
+    "source": "https://www.selectyouruniversity.com/college/manav-rachna-international-institute-of-research-studies-faridabad-cid-25536/courses-and-fees",
+    "note": "University mark used for both university and affiliated MRAC roles, not a separate club logo."
+  },
+  "ybi": {
+    "name": "ybi",
+    "slug": "ybi",
+    "image": "assets/logos/ybi.png",
+    "source": "https://yourstory.com/companies/ybi-foundation",
+    "note": "Company profile mark."
+  },
+  "eduskills": {
+    "name": "eduskills",
+    "slug": "eduskills",
+    "image": "assets/logos/eduskills.jpg",
+    "source": "https://grietsdc.in/agreements.html",
+    "note": "Institution partner page foundation emblem."
+  },
+  "fossee": {
+    "name": "fossee",
+    "slug": "fossee",
+    "image": "assets/logos/fossee.png",
+    "source": "https://suchinton.github.io/portfolio/fossee/",
+    "note": "Program and institution marks as reproduced by a former participant."
   }
 }
